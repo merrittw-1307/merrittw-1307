@@ -76,6 +76,17 @@ BEng Data Science
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [uoe-wearable-activity-recognition](https://github.com/merrittw-1307/uoe-wearable-activity-recognition) | Real-time HAR system using 1D-CNN on-device inference via RESpeck wearable sensor. 95% offline / 90.9% real-time accuracy across 11 activity classes. | Flutter · TFLite · BLE |
+| [uoe-llm-reasoning-and-rlhf-finetuning](https://github.com/merrittw-1307/uoe-llm-reasoning-and-rlhf-finetuning) | LLM mathematical reasoning evaluation (CoMAT + Shapley values) and Qwen-2.5-0.5B fine-tuning via SFT + GRPO on GSM8K. | Python · HuggingFace · W&B |
+| [merritt-persistent-llm-identity-experiment](https://github.com/merrittw-1307/merritt-persistent-llm-identity-experiment) | Experiment in file-based LLM identity persistence — organic state ecology, cron-driven autonomous agents, three-tier memory system. | Node.js · Markdown · Cron |
+| [uoe-edinburgh-literary-geovis](https://github.com/merrittw-1307/uoe-edinburgh-literary-geovis) | MSc dissertation — geovisualization of Edinburgh literary place mentions using the LitLong/Palimpsest dataset. | Python · D3.js · GIS |
+
+---
+
 ## 📫 Get In Touch
 
 - 📧 Email: [MerrittW1307@gmail.com](mailto:MerrittW1307@gmail.com)
