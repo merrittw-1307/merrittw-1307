@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I'm Merritt Wang 👋</h1>
 <h3 align="center">MSc Computer Science @ University of Edinburgh</h3>
+<h4 align="center">Applied AI/ML · NLP/LLM Evaluation · Software Engineering</h4>
 
 <p align="center">
-  <a href="www.linkedin.com/in/merritt-wang">
+  <a href="https://www.linkedin.com/in/merritt-wang/">
     <img src="https://img.shields.io/badge/LinkedIn-Merritt%20Wang-0077B5?style=flat&logo=linkedin" />
   </a>
   <a href="mailto:MerrittW1307@gmail.com">
@@ -18,21 +19,24 @@
 
 I'm a postgraduate student in Computer Science at the **University of Edinburgh**, with an undergraduate background in **Data Science** (BEng, China University of Geosciences, Beijing). My academic journey spans data engineering, machine learning, and applied AI — and I'm currently deepening my focus toward **AI/ML systems**, **large language models**, and **data visualisation**.
 
+I work across the applied AI lifecycle: designing evaluation experiments, analysing model behaviour, building data pipelines, and deploying lightweight models in usable software systems. My strongest current interests are **NLP/LLM evaluation**, **model fine-tuning**, **on-device inference**, and the engineering decisions that make machine-learning systems reliable in practice.
+
 Beyond the technical, I have a growing research interest in the **ethics, consciousness, and societal implications of AI Agents** — exploring questions around AI alignment, emergent agent behaviour, and responsible AI development. I believe that as AI systems become more autonomous, understanding their ethical boundaries is just as important as building them.
 
-I'm actively seeking **full-time opportunities in the UK** in software engineering, data science, or AI/ML-related roles.
+I'm actively seeking **full-time opportunities in the UK** in software engineering, data science, or AI/ML-related roles, with particular interest in opportunities in **Edinburgh, Glasgow, London, and across the UK**.
 
 ---
 
 ## 🎓 Education
 
-**🏛 University of Edinburgh** — Edinburgh, UK
-MSc Computer Science
-*Sep 2025 – Present*
+**🏛 University of Edinburgh** — Edinburgh, UK<br>
+MSc Computer Science<br>
+*Sep 2025 – 2026*
 
-**🏛 China University of Geosciences (Beijing)** — Beijing, China
-BEng Data Science
-*Sep 2021 – Jun 2025*
+**🏛 China University of Geosciences (Beijing)** — Beijing, China<br>
+BEng Data Science and Big Data Technology<br>
+*Sep 2021 – Jun 2025*<br>
+Average: **85.15/100**
 
 ---
 
@@ -67,12 +71,17 @@ BEng Data Science
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Typora](https://img.shields.io/badge/Typora-000000?style=flat)
 
+**AI/ML & Engineering**
+
+Python · PyTorch · TensorFlow/Keras · TensorFlow Lite · Hugging Face · scikit-learn · pandas · NumPy · Flutter · BLE · D3.js · Git · Jupyter · Weights & Biases
+
 ---
 
 ## 📌 Currently Working On
 
-- 📍 **MSc Dissertation** — Geographic visualisation of Edinburgh place names in literary texts, using the LitLong/Palimpsest database. Exploring author spatial fingerprints, narrative topology, and the geography of literary silence.
+- 📍 **MSc Dissertation** — Geographic visualisation of Edinburgh place names in literary texts, using the LitLong/Palimpsest database. The study covers **620 literary works, 2,135 place names, and 50,248 place mentions**, with six interactive prototypes and an ethics-approved user study.
 - 🤖 **AI Ethics Research** — Independent study on the development of AI agent consciousness discourse and ethical frameworks for autonomous systems.
+- 🧠 **LLM Evaluation and Fine-Tuning** — Experiments with structured mathematical reasoning, Shapley-value attribution, supervised fine-tuning, and GRPO on small language models.
 
 ---
 
@@ -80,10 +89,15 @@ BEng Data Science
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [uoe-wearable-activity-recognition](https://github.com/merrittw-1307/uoe-wearable-activity-recognition) | Real-time HAR system using 1D-CNN on-device inference via RESpeck wearable sensor. 95% offline / 90.9% real-time accuracy across 11 activity classes. | Flutter · TFLite · BLE |
-| [uoe-llm-reasoning-and-rlhf-finetuning](https://github.com/merrittw-1307/uoe-llm-reasoning-and-rlhf-finetuning) | LLM mathematical reasoning evaluation (CoMAT + Shapley values) and Qwen-2.5-0.5B fine-tuning via SFT + GRPO on GSM8K. | Python · HuggingFace · W&B |
-| [merritt-persistent-llm-identity-experiment](https://github.com/merrittw-1307/merritt-persistent-llm-identity-experiment) | Experiment in file-based LLM identity persistence — organic state ecology, cron-driven autonomous agents, three-tier memory system. | Node.js · Markdown · Cron |
-| [uoe-edinburgh-literary-geovis](https://github.com/merrittw-1307/uoe-edinburgh-literary-geovis) | MSc dissertation — geovisualization of Edinburgh literary place mentions using the LitLong/Palimpsest dataset. | Python · D3.js · GIS |
+| [uoe-wearable-activity-recognition](https://github.com/merrittw-1307/uoe-wearable-activity-recognition) | Real-time HAR system using 1D-CNN on-device inference via RESpeck wearable sensor. **95.52% average accuracy** across five offline folds and **90.9% live-device accuracy** across 11 activity classes; model inference under 50 ms. | Flutter · TFLite · BLE |
+| [uoe-llm-reasoning-and-rlhf-finetuning](https://github.com/merrittw-1307/uoe-llm-reasoning-and-rlhf-finetuning) | LLM mathematical reasoning evaluation using **CoMAT and Shapley values**, plus Qwen-2.5-0.5B fine-tuning via **SFT and GRPO** with verifiable rewards on GSM8K. | Python · Hugging Face · W&B |
+| [merritt-persistent-llm-identity-experiment](https://github.com/merrittw-1307/merritt-persistent-llm-identity-experiment) | Experiment in file-based LLM identity persistence — organic state ecology, scheduled autonomous agents, and a three-tier memory system. | Node.js · Markdown · Cron |
+| [uoe-edinburgh-literary-geovis](https://github.com/merrittw-1307/uoe-edinburgh-literary-geovis) | MSc dissertation — geovisualization of Edinburgh literary place mentions across **620 works and 50,248 mentions**, with six interactive prototypes and a reported **69% author-matching result** against a 20% random baseline. | Python · D3.js · GIS |
+
+### Additional Coursework Projects
+
+- **Transformer-based NMT analysis** — Compared a small German–English Transformer trained from scratch with a pretrained Helsinki model using BLEU, chrF, length-ratio, repetition, attention-coverage, and manual error analysis; also investigated ALiBi relative-position bias.
+- **Blockchain auction system** — Implemented a Solidity 0.8.20 ERC-721 commit–reveal Vickrey auction and exercised the full commit, reveal, finalise, and withdrawal flow on Sepolia while recording gas usage.
 
 ---
 
@@ -97,4 +111,3 @@ BEng Data Science
 
 <p align="center">
   <i>Open to full-time roles in Software Engineering · Data Science · AI/ML · UK-based or Remote</i>
-</p>
